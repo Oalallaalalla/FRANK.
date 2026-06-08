@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portal privado RMX STREAMING para accesos de FRANCK.">
+  <title>RMX STREAMING | FRANCK</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="is-loading">
+  <div class="intro-loader" id="intro-loader" aria-live="polite" aria-label="Desbloqueando pagina">
+    <div class="loader-grid" aria-hidden="true"></div>
+    <div class="loader-card">
+      <div class="loader-logo-shell">
+        <img src="assets/mrx-logo.png" alt="Logo RMX STREAMING">
+      </div>
+      <p class="loader-title" data-text="Desbloqueando pagina">Desbloqueando pagina</p>
+      <div class="loader-bar" aria-hidden="true"><span></span></div>
+      <div class="loader-pulse" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+
+  <canvas class="matrix-canvas" id="matrix-canvas" aria-hidden="true"></canvas>
+  <canvas class="vault3d-canvas" id="vault3d-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="RMX STREAMING">
+      <span class="brand-mark">
+        <img src="assets/mrx-logo.png" alt="Logo RMX STREAMING">
+      </span>
+      <span class="brand-copy">
+        <strong>RMX STREAMING</strong>
+        <small>Private Access</small>
+      </span>
+    </a>
+
+    <div class="header-status" aria-label="Vault online">
+      <span></span>
+      Vault online
+    </div>
+  </header>
+
+  <main class="vault-shell" id="inicio">
+    <section class="vault-hero" aria-label="Datos del cliente">
+      <div class="vault-title">
+        <span class="vip-kicker">Acceso desbloqueado</span>
+        <h1>FRANCK</h1>
+        <p>Credenciales privadas listas para copiar por plataforma.</p>
+        <div class="hero-actions">
+          <a class="support-button" href="https://wa.me/" target="_blank" rel="noreferrer">Soporte WhatsApp</a>
+        </div>
+      </div>
+
+      <aside class="client-card" aria-label="Perfil del cliente">
+        <div class="client-avatar">
+          <img src="assets/franck-logo.png" alt="Logo de FRANCK">
+        </div>
+        <div class="client-info">
+          <span>Cliente</span>
+          <strong>FRANCK</strong>
+        </div>
+        <div class="client-stats">
+          <div>
+            <span>Estado</span>
+            <strong class="live-active">Activo</strong>
+          </div>
+          <div>
+            <span>Entrega</span>
+            <strong>07/06/2026</strong>
+          </div>
+          <div>
+            <span>Plataformas</span>
+            <strong>4</strong>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="accounts-grid" aria-label="Accesos streaming">
+      <article class="account-card crunchyroll">
+        <div class="card-top">
+          <div class="platform-logo">
+            <img src="assets/crunchyroll.svg" alt="Crunchyroll">
+          </div>
+          <span class="status">Activo</span>
+        </div>
+
+        <div class="credential-list">
+          <div class="credential-row">
+            <span>Correo</span>
+            <div class="credential-control">
+              <input type="text" value="crunchy@correo.com" readonly>
+              <button class="field-copy" type="button">Copiar</button>
+            </div>
+          </div>
+          <div class="credential-row">
+            <span>Contrasena</span>
+            <div class="credential-control has-reveal">
+              <input type="password" value="Crunchy2026" readonly>
+              <button class="field-reveal" type="button">Ver</button>
+              <button class="field-copy" type="button">Copiar</button>
+            </div>
+          </div>
+          <div class="credential-row">
+            <span>PIN</span>
+            <div class="credential-control">
+              <input type="text" value="1826" readonly>
+              <button class="field-copy" type="button">Copiar</button>
+            </div>
+          </div>
+        </div>
+
+      </article>
+
+      <article class="account-card prime">
+        <div class="card-top">
+          <div class="platform-logo">
+            <img src="assets/prime-video.svg" alt="Prime Video">
+          </div>
+          <span class="status">Activo</span>
+        </div>
+
+        <div class="credential-list">
+          <div class="credential-row">
+            <span>Correo</span>
+            <div class="credential-control">
+              <input type="text" value="amazon@correo.com" readonly>
+              <button class="field-copy" type="button">Copiar</button>
+            </div>
+          </div>
+          <div class="credential-row">
+            <span>Contrasena</span>
+            <div class="credential-control has-reveal">
+              <input type="password" value="Prime2026" readonly>
+              <button class="field-reveal" type="button">Ver</button>
+              <button class="field-copy" type="button">Copiar</button>
+            </div>
+          </div>
+          <div class="credential-row">
+            <span>PIN</span>
+            <div class="credential-control">
+              <input type="text" value="2408" readonly>
+              <button class="field-copy" type="button">Copiar</button>
+            </div>
+          </div>
+        </div>
+
+      </article>
+
+      <article class="account-card hbo">
+        <div class="card-top">
+          <div class="platform-logo">
+            <img src="assets/hbo-max.svg" alt="HBO Max">
+          </div>
+          <span class="status">Activo</span>
+        </div>
+
+        <div class="credential-list">
+          <div class="credential-row">
+            <span>Correo</span>
+            <div class="credential-control">
+              <input type="text" value="hbo@correo.com" readonly>
+              <button class="field-copy" type="button">Copiar</button>
+            </div>
+          </div>
+          <div class="credential-row">
+            <span>Contrasena</span>
+            <div class="credential-control has-reveal">
+              <input type="password" value="HboMax2026" readonly>
+              <button class="field-reveal" type="button">Ver</button>
+              <button class="field-copy" type="button">Copiar</button>
+            </div>
+          </div>
+          <div class="credential-row">
+            <span>PIN</span>
+            <div class="credential-control">
+              <input type="text" value="9012" readonly>
+              <button class="field-copy" type="button">Copiar</button>
+            </div>
+          </div>
+        </div>
+
+      </article>
+
+      <article class="account-card disney">
+        <div class="card-top">
+          <div class="platform-logo">
+            <img src="assets/disney-plus.svg" alt="Disney Plus">
+          </div>
+          <span class="status">Activo</span>
+        </div>
+
+        <div class="credential-list">
+          <div class="credential-row">
+            <span>Correo</span>
+            <div class="credential-control">
+              <input type="text" value="disney@correo.com" readonly>
+              <button class="field-copy" type="button">Copiar</button>
+            </div>
+          </div>
+          <div class="credential-row">
+            <span>Contrasena</span>
+            <div class="credential-control has-reveal">
+              <input type="password" value="Disney2026" readonly>
+              <button class="field-reveal" type="button">Ver</button>
+              <button class="field-copy" type="button">Copiar</button>
+            </div>
+          </div>
+          <div class="credential-row">
+            <span>PIN</span>
+            <div class="credential-control">
+              <input type="text" value="3310" readonly>
+              <button class="field-copy" type="button">Copiar</button>
+            </div>
+          </div>
+        </div>
+
+      </article>
+    </section>
+  </main>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
